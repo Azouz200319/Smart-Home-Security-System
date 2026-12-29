@@ -1,0 +1,7 @@
+aiocoap
+facenet-pytorch
+numpy
+opencv-python
+PyQt5
+requests
+torch
